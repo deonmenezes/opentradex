@@ -107,17 +107,30 @@ cd packages/mobile && npm install && npx expo start
 
 ## Quickstart
 
+### Published npm package
+
 ```bash
 # 1. First-time setup — pick your rails, set paper mode, drop in API keys
-opentradex onboard
+npx opentradex onboard
 
 # 2. Boot the gateway (HTTP + WS on :3210)
-opentradex run
+npx opentradex run
 
 # 3. Open the cockpit
 npm run ui                  # web
 npm run desktop             # Electron
 ```
+
+### From a cloned source repository
+
+```bash
+npm install
+npm run build
+npm run onboard
+npm run gateway
+```
+
+On Windows, `npx opentradex ...` may fail when running from a cloned repository because the CLI executable is only available after installing the published package. For local source development, use the provided npm scripts instead.
 
 Then tell it what to do:
 
