@@ -25,7 +25,7 @@ const logos: Record<string, { bg: string; content: React.ReactNode }> = {
       </svg>
     ),
   },
-  tradingview: {
+  stocks: {
     bg: 'bg-[#0E1D2E] ring-1 ring-[#2962FF]/30',
     content: (
       <svg viewBox="0 0 32 32" className="w-2/3 h-2/3">

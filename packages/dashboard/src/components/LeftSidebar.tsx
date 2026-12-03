@@ -16,7 +16,7 @@ const exchangeStyles: Record<string, { bg: string; text: string }> = {
   polymarket: { bg: 'bg-purple-500/20', text: 'text-purple-400' },
   alpaca: { bg: 'bg-yellow-500/20', text: 'text-yellow-400' },
   crypto: { bg: 'bg-orange-500/20', text: 'text-orange-400' },
-  tradingview: { bg: 'bg-green-500/20', text: 'text-green-400' },
+  stocks: { bg: 'bg-green-500/20', text: 'text-green-400' },
 };
 
 export default memo(function LeftSidebar({ positions, trades, markets, onClose, onPositionAction, onMarketSelect }: LeftSidebarProps) {

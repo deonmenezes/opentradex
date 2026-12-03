@@ -1,4 +1,4 @@
-/** TradingView / Yahoo Finance connector for stocks */
+/** Stocks connector (Yahoo Finance quotes) */
 
 import type { Market, MarketConnector, Quote, OrderBook } from '../types.js';
 import { httpGet, retry } from './base.js';
@@ -32,9 +32,9 @@ const POPULAR_TICKERS = [
   'SPY', 'QQQ', 'IWM', 'DIA', 'VTI', 'VOO',
 ];
 
-export function createTradingViewConnector(): MarketConnector {
+export function createStocksConnector(): MarketConnector {
   return {
-    name: 'tradingview',
+    name: 'stocks',
 
     async scan(limit = 40): Promise<Market[]> {
       const symbols = POPULAR_TICKERS.slice(0, limit).join(',');
@@ -46,7 +46,7 @@ export function createTradingViewConnector(): MarketConnector {
 
       return (data.quoteResponse?.result || []).map(q => ({
         id: q.symbol,
-        exchange: 'tradingview',
+        exchange: 'stocks',
         symbol: q.symbol,
         title: q.longName || q.shortName || q.symbol,
         price: q.regularMarketPrice,
@@ -78,7 +78,7 @@ export function createTradingViewConnector(): MarketConnector {
 
       return (quotes.quoteResponse?.result || []).map(q => ({
         id: q.symbol,
-        exchange: 'tradingview',
+        exchange: 'stocks',
         symbol: q.symbol,
         title: q.longName || q.shortName || q.symbol,
         price: q.regularMarketPrice,
@@ -109,7 +109,7 @@ export function createTradingViewConnector(): MarketConnector {
       return {
         market: {
           id: q.symbol,
-          exchange: 'tradingview',
+          exchange: 'stocks',
           symbol: q.symbol,
           title: q.longName || q.shortName || q.symbol,
           price: q.regularMarketPrice,

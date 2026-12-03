@@ -194,7 +194,7 @@ async function executeTool(name: string, args: Record<string, unknown>): Promise
         // Risk check first
         const riskCheck = checkRisk({
           symbol: String(args.symbol),
-          exchange: String(args.exchange) as 'kalshi' | 'polymarket' | 'alpaca' | 'crypto' | 'tradingview',
+          exchange: String(args.exchange) as 'kalshi' | 'polymarket' | 'alpaca' | 'crypto' | 'stocks',
           side: args.action === 'buy' ? 'long' : 'short',
           size: Number(args.size),
           price: Number(args.price) || 0,
