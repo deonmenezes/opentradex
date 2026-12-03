@@ -235,7 +235,7 @@ This PRD defines v1.0: a **rock-solid gateway**, a **mobile app where every butt
 ## Non-Goals (Out of Scope)
 
 - **Live trading polish beyond the existing 24h mode lock.** Live trading stays feature-complete at current scope; UX refinement for live mode is a post-v1.0 concern.
-- **New market connectors.** The existing 7 connectors (polymarket, kalshi, alpaca, crypto, tradingview, base) are the v1.0 set. The other 5 referenced in the README (Binance, Coinbase, OANDA, MT5, Dukascopy, Robinhood, DraftKings, IBKR) remain marked "planned".
+- **New market connectors.** The existing 7 connectors (polymarket, kalshi, alpaca, crypto, stocks, base) are the v1.0 set. The other 5 referenced in the README (Binance, Coinbase, OANDA, MT5, Dukascopy, Robinhood, DraftKings, IBKR) remain marked "planned".
 - **Backtesting engine.** Paper simulation via the existing risk engine is the scope; no historical replay.
 - **Strategy marketplace / shared configs.** Each user's config stays local.
 - **Multi-user / team features.** Single-user, single-machine — no auth beyond the bearer token for remote access.

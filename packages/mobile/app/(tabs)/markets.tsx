@@ -39,7 +39,7 @@ const SEARCH_DEBOUNCE_MS = 300;
 const EXTRA_CONNECTORS = [
   'kalshi',
   'polymarket',
-  'tradingview',
+  'stocks',
   'crypto',
   'alpaca',
 ];

@@ -23,7 +23,7 @@ One harness. Every market. Paper by default. Your keys, your rules.
 
 ## Why OpenTradex
 
-Every serious trader ends up juggling ten tabs, three terminals, a TradingView chart,
+Every serious trader ends up juggling ten tabs, three terminals, a charting tab,
 a half-broken Polymarket script, and a Slack channel full of signals nobody has time to read.
 
 **OpenTradex is the command cockpit that replaces the tab sprawl.**
@@ -42,7 +42,7 @@ No SaaS. No account. No telemetry. Your API keys stay on your machine.
 
 | | |
 |---|---|
-| **12 connectors** | Polymarket · Kalshi · TradingView · Alpaca · IBKR · Binance · Coinbase · OANDA · MetaTrader 5 · Dukascopy · Robinhood · DraftKings |
+| **12 connectors** | Polymarket · Kalshi · Stocks · Alpaca · IBKR · Binance · Coinbase · OANDA · MetaTrader 5 · Dukascopy · Robinhood · DraftKings |
 | **Houston-style cockpit** | Resizable 3-pane dark terminal inspired by pro trading desks |
 | **AI harness** | Bring your own model — Anthropic, Google, OpenAI-compatible, or local CLIs |
 | **Real-time wire** | Native WebSocket with SSE fallback for positions, trades, and news |
@@ -142,7 +142,7 @@ Then tell it what to do:
 │ BTC-EOY-120K   │                                          │  Reuters    14m   │
 │ FED-SEP-CUT    │   ⚡ Connector Audit                      │  Bloomberg  28m   │
 │                │   ⚡ Cross-Market Scan                    │  FT         45m   │
-│ MARKET SCANNER │   ⚡ TradingView Pass                     │  CNBC       33m   │
+│ MARKET SCANNER │   ⚡ Stocks Pass                          │  CNBC       33m   │
 │ FED-SEP 43¢    │                                          │  WSJ        48m   │
 │ BTC-EOY 38¢    │   COMMAND · _                            │  CoinDesk   62m   │
 └────────────────┴──────────────────────────────────────────┴───────────────────┘
@@ -164,7 +164,7 @@ Then tell it what to do:
 |---|---|---|---|
 | **Polymarket** | Prediction markets | USDC / CLOB | Built-in |
 | **Kalshi** | Prediction markets | CFTC-regulated | Built-in |
-| **TradingView** | Charts & signals | Webhook + MCP bridge | Built-in |
+| **Stocks** | Equities | Yahoo Finance quotes | Built-in |
 | **Alpaca** | Equities & options | Paper + live | Bring key |
 | **Interactive Brokers** | Equities & options | TWS API | Bring key |
 | **Binance** | Crypto | Spot + perp | Bring key |
@@ -215,7 +215,7 @@ opentradex/
 │   ├── ai/                     # provider registry + adapters
 │   ├── markets/                # per-exchange connectors
 │   ├── gateway/                # HTTP + WebSocket + SSE server (:3210)
-│   ├── mcp/                    # MCP bridge for TradingView etc.
+│   ├── mcp/                    # MCP server
 │   ├── risk.ts                 # Kelly sizing, daily-loss caps, kill switches
 │   ├── config.ts               # Config + mode lock
 │   ├── onboard.ts              # Interactive setup wizard
