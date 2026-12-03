@@ -24,7 +24,7 @@ const channels = [
 const missionCards = [
   { id: '1', title: 'CONNECTOR AUDIT', description: 'Audit this OpenTradex workspace. Tell me which rails, feeds, channels, and credentials are configured, what is still missing, and the smartest next step.' },
   { id: '2', title: 'CROSS-MARKET SCAN', description: 'Scan the enabled market rails, compare overlapping themes, and surface the best 3 setups before recommending one paper trade or pass.' },
-  { id: '3', title: 'TRADINGVIEW PASS', description: 'Use the TradingView lane and focus on this watchlist: SPY, QQQ, BTCUSD, NQ1!. Tell me which symbols or macro instruments deserve attention.' },
+  { id: '3', title: 'STOCKS PASS', description: 'Use the stocks lane and focus on this watchlist: SPY, QQQ, BTCUSD, NQ1!. Tell me which symbols or macro instruments deserve attention.' },
 ];
 
 export default memo(function ChatCockpit({ selectedChannel, onChannelChange, onCommand, status: _status }: ChatCockpitProps) {

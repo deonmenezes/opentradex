@@ -13,8 +13,8 @@ function mapExchange(raw: string): Exchange {
   if (s === 'polymarket') return 'polymarket';
   if (s === 'alpaca') return 'alpaca';
   if (s === 'crypto') return 'crypto';
-  // stocks, commodities, tradingview → tradingview
-  return 'tradingview';
+  // stocks, commodities and anything else → stocks
+  return 'stocks';
 }
 
 export interface TradeResult {
@@ -144,7 +144,7 @@ export class TradeExecutor extends EventEmitter {
       success: true,
       orderId: order.id,
       symbol: order.symbol,
-      exchange: mapExchange(order.exchange || 'tradingview'),
+      exchange: mapExchange(order.exchange || 'stocks'),
       side: order.side,
       quantity: order.quantity,
       price: filledPrice,
@@ -204,7 +204,7 @@ export class TradeExecutor extends EventEmitter {
   }
 
   private syncToHarness(order: Order, filledPrice: number): void {
-    const exchange = mapExchange(order.exchange || 'tradingview');
+    const exchange = mapExchange(order.exchange || 'stocks');
     const harnessSide: Side = order.side === 'buy' ? 'long' : 'short';
     const existing = getRiskPositions().find((p) => p.symbol === order.symbol && p.exchange === exchange);
 

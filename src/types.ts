@@ -1,6 +1,6 @@
 /** Core types for OpenTradex harness */
 
-export type Exchange = 'kalshi' | 'polymarket' | 'tradingview' | 'crypto' | 'alpaca';
+export type Exchange = 'kalshi' | 'polymarket' | 'stocks' | 'crypto' | 'alpaca';
 export type Side = 'yes' | 'no' | 'long' | 'short';
 
 export interface Market {
@@ -61,7 +61,7 @@ export interface MarketConnector {
 export interface HarnessConfig {
   kalshi?: { apiKey?: string; privateKey?: string; demo?: boolean };
   polymarket?: { baseUrl?: string };
-  tradingview?: { apiKey?: string };
+  stocks?: { apiKey?: string };
   crypto?: { provider?: 'coingecko' | 'kraken' };
   alpaca?: { apiKey?: string; secretKey?: string; paper?: boolean };
 }

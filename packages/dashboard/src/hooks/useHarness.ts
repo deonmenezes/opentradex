@@ -67,7 +67,7 @@ const initialStatus: HarnessStatus = {
     kalshi: false,
     polymarket: false,
     alpaca: false,
-    tradingview: false,
+    stocks: false,
     crypto: false,
   },
   capital: 0,
@@ -177,7 +177,7 @@ export function useHarness() {
                 kalshi: data.exchanges?.includes('kalshi') ?? true,
                 polymarket: data.exchanges?.includes('polymarket') ?? true,
                 alpaca: data.exchanges?.includes('alpaca') ?? false,
-                tradingview: data.exchanges?.includes('tradingview') ?? true,
+                stocks: data.exchanges?.includes('stocks') ?? true,
                 crypto: data.exchanges?.includes('crypto') ?? true,
               },
             }));
