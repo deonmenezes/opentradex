@@ -117,7 +117,7 @@ export const SKILLS: Skill[] = [
     category: 'inspect',
     description: 'Scan live markets across enabled rails. Returns a ranked list of opportunities.',
     args: [
-      { name: 'rail', type: 'enum', required: false, description: 'Filter by rail', enumValues: ['all', 'kalshi', 'polymarket', 'crypto', 'tradingview'], defaultValue: 'all' },
+      { name: 'rail', type: 'enum', required: false, description: 'Filter by rail', enumValues: ['all', 'kalshi', 'polymarket', 'crypto', 'stocks'], defaultValue: 'all' },
       { name: 'limit', type: 'number', required: false, description: 'Max results', defaultValue: 10 },
     ],
     destructive: false,

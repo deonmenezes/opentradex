@@ -19,7 +19,7 @@ export interface HarnessStatus {
     kalshi: boolean;
     polymarket: boolean;
     alpaca: boolean;
-    tradingview: boolean;
+    stocks: boolean;
     crypto: boolean;
   };
   capital: number;

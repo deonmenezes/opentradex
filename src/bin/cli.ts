@@ -410,7 +410,7 @@ async function main(): Promise<void> {
   kalshi       Prediction markets (elections, events)
   polymarket   Prediction markets (crypto-native)
   alpaca       US stocks, ETFs, options, crypto
-  tradingview  Stock data via Yahoo Finance
+  stocks       Stock data via Yahoo Finance
   crypto       Cryptocurrency via CoinGecko + Kraken
 
 \x1b[1mEXAMPLES\x1b[0m

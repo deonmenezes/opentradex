@@ -8,7 +8,7 @@ export * from './risk.js';
 import type { Exchange, Market, MarketConnector, HarnessConfig } from './types.js';
 import { createKalshiConnector } from './markets/kalshi.js';
 import { createPolymarketConnector } from './markets/polymarket.js';
-import { createTradingViewConnector } from './markets/tradingview.js';
+import { createStocksConnector } from './markets/stocks.js';
 import { createCryptoConnector } from './markets/crypto.js';
 import { createAlpacaConnector } from './markets/alpaca.js';
 
@@ -18,7 +18,7 @@ export class OpenTradex {
   constructor(config: HarnessConfig = {}) {
     this.connectors.set('kalshi', createKalshiConnector(config.kalshi));
     this.connectors.set('polymarket', createPolymarketConnector(config.polymarket));
-    this.connectors.set('tradingview', createTradingViewConnector());
+    this.connectors.set('stocks', createStocksConnector());
     this.connectors.set('crypto', createCryptoConnector());
     this.connectors.set('alpaca', createAlpacaConnector(config.alpaca));
   }
