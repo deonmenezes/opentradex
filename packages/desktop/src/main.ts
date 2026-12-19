@@ -325,7 +325,7 @@ function createMenu(): void {
         {
           label: 'Join Discord',
           click: () => {
-            openExternalSafe('https://discord.gg/tNfdVQU5');
+            openExternalSafe('https://discord.gg/xsCUdF8w83');
           },
         },
       ],
